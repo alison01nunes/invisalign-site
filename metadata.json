@@ -1,0 +1,7 @@
+{
+  "name": "Dr. Elton Umbelino | Invisalign Portfolio",
+  "description": "Landing page de luxo para Invisalign com assistente de IA integrado.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
